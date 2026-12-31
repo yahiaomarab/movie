@@ -4,6 +4,10 @@
 
 A Flutter movie-browsing app with Firebase auth, Hive local storage and clean-architecture feature modules.
 
+![Movie app artwork](assets/images/movie.png)
+
+_App artwork from the repo — not a screenshot._
+
 ## Features
 
 - Feature modules under `lib/features/` with a shared `core/` layer
@@ -33,8 +37,8 @@ flutter test
 
 ## Status
 
-Learning project (2024).
+Learning project (2024). Requires Firebase (Auth/Firestore/Storage) and the movie API key/base URL configured in `lib/core/network/api-constants.dart`; `test/widget_test.dart` is commented out. Verification (2026-12-31): source inspected; Flutter run/analyze/test and a screenshot were not completed in this pass, so none is claimed.
 
 ---
 
-**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer · [LinkedIn](https://www.linkedin.com/in/yahia-omar-169830284/)
+**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer
