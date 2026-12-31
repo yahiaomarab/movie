@@ -3,7 +3,7 @@ class ApiConstance {
   static const String baseUrl = 'https://api.themoviedb.org/3/';
 
 
-  static const String apiKey = '52384181cde0bdd6f21ec4369dfc9374';
+  static const String apiKey = String.fromEnvironment('TMDB_API_KEY');
 
 
   static const String trendingDayUrl = 'trending/all/day';

@@ -37,8 +37,7 @@ flutter test
 
 ## Status
 
-Learning project (2024). Requires Firebase (Auth/Firestore/Storage) and the movie API key/base URL configured in `lib/core/network/api-constants.dart`; `test/widget_test.dart` is commented out. Verification (2026-12-31): source inspected; Flutter run/analyze/test and a screenshot were not completed in this pass, so none is claimed.
-
+Learning project (2024). Requires Firebase (Auth/Firestore/Storage) and a TMDB API key passed at run time — the previously hardcoded key was removed from source in this pass, so run with `flutter run --dart-define=TMDB_API_KEY=<your-key>` (rotate the old key, it remains in git history). `test/widget_test.dart` is commented out. Verified (2026-12-31): `flutter pub get` succeeds and `flutter analyze` reports 0 errors after fixing a case-sensitive import (`tv-Airing-repo.dart` -> `tv-airing-repo.dart`). A web build on the newest Flutter (3.50) currently fails inside the old `font_awesome_flutter` 10.x dependency (`IconData` is now a final class); upgrading that package is a breaking change, so no web screenshot is claimed.
 ---
 
-**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer
+**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer · [LinkedIn](https://www.linkedin.com/in/yahia-omar-019b70238/)

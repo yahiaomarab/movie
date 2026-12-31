@@ -4,7 +4,7 @@ import 'package:movie/core/network/failure.dart';
 import 'package:movie/features/tv/home/data/data-source/local/tv-airing.dart';
 import 'package:movie/features/tv/home/data/data-source/remote/tv-airing.dart';
 import 'package:movie/features/tv/home/domain/entity/airing/tv-airing-entity.dart';
-import 'package:movie/features/tv/home/domain/repo/tv-Airing-repo.dart';
+import 'package:movie/features/tv/home/domain/repo/tv-airing-repo.dart';
 
 class TvAiringRepoImpl extends TvAiringRepo {
   final TvAiringRemoteDataSource tvAiringRemoteDataSource;
